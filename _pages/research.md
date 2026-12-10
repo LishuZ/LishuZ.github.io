@@ -50,6 +50,17 @@ redirect_from:
   border-bottom-color: currentColor;
 }
 .page__content p.paper-meta { margin: 0 0 0.2em; font-size: 0.9em; font-weight: 400; color: #74695f; }
+.page__content p.paper-meta a.coauthor-link {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid #A8C7CE;
+}
+.page__content p.paper-meta a.coauthor-link:hover,
+.page__content p.paper-meta a.coauthor-link:focus-visible {
+  color: #426b75;
+  border-bottom-color: currentColor;
+}
 .page__content p.abstract { margin: 0.55em 0 0; max-width: 46em; color: #3a352f; }
 .page__content p.award {
   font-family: "Source Serif 4", Georgia, Times, serif;
@@ -99,6 +110,9 @@ redirect_from:
 {: .theme .theme-crm}
 
 ### <a class="paper-title-link" href="/files/CRM_dependence.pdf">Measuring Critical Raw Material Dependence</a> <span class="jmp-label">Job Market Paper</span> &ensp;<a href="/files/CRM_dependence.pdf">[Draft]</a>
+
+with <a class="coauthor-link" href="https://sites.google.com/site/petertankov/">Peter Tankov</a> and <a class="coauthor-link" href="https://sites.google.com/view/odzerbib">Olivier David Zerbib</a>.
+{: .paper-meta}
 
 Critical raw materials face growing geopolitical disruption, yet little is known about which firms ultimately bear these shocks or how they adjust. We trace material requirements through production paths and product portfolios to measure the structural dependence of 12,486 firms on 55 materials, which varies widely within narrow industries. Material-price changes raise firms’ costs almost one for one with the cost pressure the measure implies. Greater material-price pressure is followed by lower operating cash flow and more external financing, especially after supply-tightening events. Dependence is associated with higher return volatility and downside risk, and firms that depend on the same materials share cost fundamentals and comove in returns across industries. Material dependence is thus a source of liquidity and equity risk for firms, yet most of it is out of public sight.
 {: .abstract}

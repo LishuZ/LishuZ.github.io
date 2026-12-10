@@ -109,7 +109,7 @@ redirect_from:
 ## Critical Raw Materials, Production Networks, and Finance
 {: .theme .theme-crm}
 
-### <a class="paper-title-link" href="/files/CRM_dependence.pdf">Measuring Critical Raw Material Dependence</a> <span class="jmp-label">Job Market Paper</span> &ensp;<a href="/files/CRM_dependence.pdf">[Draft]</a>
+### <a class="paper-title-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7739860">Measuring Critical Raw Material Dependence</a> <span class="jmp-label">Job Market Paper</span> &ensp;<a href="/files/CRM_dependence.pdf">[Draft]</a>
 
 with <a class="coauthor-link" href="https://sites.google.com/site/petertankov/">Peter Tankov</a> and <a class="coauthor-link" href="https://sites.google.com/view/odzerbib">Olivier David Zerbib</a>.
 {: .paper-meta}
